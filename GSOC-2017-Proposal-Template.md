@@ -38,7 +38,9 @@ Very detailed description of the project idea.
 - Include technologies you are planning to use and your familiarity with them.
 
 # Project Schedule
-Include a weekly timeline for your project. What do you expect to have ready till each of the three evaluations? One of the keys to a successful project is very good planning. Try to set realistic goals for each sprint, leave buffer for delays. If you are planning to go on a vacation, or will be off-the-grid for a few days, then mention those in the timeline. 
+- Include a weekly timeline for your project from when the coding period begins to the end of the program. What do you expect to have ready till each of the three evaluations? One of the keys to a successful project is very good planning. Try to set realistic goals for each sprint, leave buffer for delays. If you are planning to go on a vacation, or will be off-the-grid for a few days, then mention those in the timeline. 
+- Also include what you hope to achieve in the community bonding period. We will be organizing an orientation program for selected students to help them ramp up on the code base and any other pre-requisites. If you feel that there is something that you will have to learn before the coding period starts, mention them here. This will help us cater the orientation program towards your specific needs. 
+- Also discuss your plans after GSOC period ends. Do you plan to continue working on the project after GSOC ends? What steps will you take to ensure that knowledge transfer to new contributors is easy?
 
 While we understand this is preliminary and will get refined over the course of the summer with help from the mentor, it will help you plan the project much better. 
 
