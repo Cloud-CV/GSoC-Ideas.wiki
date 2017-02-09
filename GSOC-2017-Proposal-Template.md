@@ -1,3 +1,8 @@
+We understand that the template has a lot of questions but this is a very important step in the process. It will not only help us know more about you and find a good fit  but will force you think to think about the project idea in great detail. By working on this proposal, you will already be taking your first steps towards a successful summer. We recommend that you start early and iterate on the application by getting feedback from the mentor. Please remember that you must submit your application to Google's GSOC portal. It is not possible to accept you if you do not do this.
+Please make sure your application follows the template.
+
+***
+
 # Basic Details
 - Full Name
 - Location & Time Zone
@@ -46,4 +51,3 @@ While we understand this is preliminary and will get refined over the course of 
 
 # Time
 How much time can you spend weekly on the project? **Are you doing some other internship along with GSOC?**  What happens when your college reopens after the summer break?
-
