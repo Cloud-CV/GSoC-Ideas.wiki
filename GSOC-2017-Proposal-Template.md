@@ -42,12 +42,22 @@ Very detailed description of the project idea.
 - If you plan to use a specific algorithm / layer / model / library / framework, mention them here. 
 - Include technologies you are planning to use and your familiarity with them.
 
+- **We can't stress enough that we want specific details! We love details! Think of this section as a specifications document that you would give to a team of software engineers and designers to build the feature.**
+
+Here is an example: 
+For instance, how will the newsfeed in EvalAI work?
+- What will the newsfeed show. Some high level ideas on what will it contain. Some rough mock ups of what it will look like. 
+- Then go into specifics of what will you need to store in the database? What is already present in the database. What other fields to store. What will the APIs look like? What will be the APIs, etc?
+- What will the workflow look like? When the user logs in, how will the data get fetched. May be identify bottlenecks such as a very convoluted database query to fetch a relatively simple information. 
+
+Hopefully this gives you a sense of what we are looking for. This is where feedback will also be important. If you aren't sure, then ask for feedback from mentors. They will point out missing details, inconsistencies etc.
+
 # Project Schedule
 - Include a weekly timeline for your project from when the coding period begins to the end of the program. What do you expect to have ready till each of the three evaluations? One of the keys to a successful project is very good planning. Try to set realistic goals for each sprint, leave buffer for delays. If you are planning to go on a vacation, or will be off-the-grid for a few days, then mention those in the timeline. 
 - Also include what you hope to achieve in the community bonding period. We will be organizing an orientation program for selected students to help them ramp up on the code base and any other pre-requisites. If you feel that there is something that you will have to learn before the coding period starts, mention them here. This will help us cater the orientation program towards your specific needs. 
 - Also discuss your plans after GSOC period ends. Do you plan to continue working on the project after GSOC ends? What steps will you take to ensure that knowledge transfer to new contributors is easy?
 
-While we understand this is preliminary and will get refined over the course of the summer with help from the mentor, it will help you plan the project much better. 
+While we understand this is preliminary and will get refined over the course of the summer with help from the mentor, it will help you plan the project much better. Think of this section as what you would give to the executives of a company who cares only about when will it get done. **Not how** will it get done, but **when** will it get done
 
 # Time
 How much time can you spend weekly on the project? **Are you doing some other internship along with GSOC?**  What happens when your college reopens after the summer break?
