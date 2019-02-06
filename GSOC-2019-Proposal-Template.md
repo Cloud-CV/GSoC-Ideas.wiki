@@ -30,7 +30,7 @@ If you have contributed to projects of CloudCV, please provide the link of the p
 # Other open source contributions
 Have you ever contributed to an open source project, if so, to which project(s)? 
 
-# Project Details. 
+# Project Details
 Very detailed description of the project idea. 
 - Use flowcharts, diagrams and mocks as much as possible
 - Think about various tests that you will have to write
