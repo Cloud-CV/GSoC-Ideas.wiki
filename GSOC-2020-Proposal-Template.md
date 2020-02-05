@@ -14,10 +14,10 @@ Please make sure your application follows the template.
 
 # Statement of Motivation
 - What is your motivation for participating in Google Summer of Code?
-- Why did you choose CloudCV
-- Why this project idea
-- What are your expectations from us during and after successful completion of the program
-- What are you hoping to learn
+- Why did you choose CloudCV?
+- Why this project idea?
+- What are your expectations from us during and after successful completion of the program?
+- What are you hoping to learn?
 
 # Experiences
 - Have you taken Computer Vision, Machine Learning, Artificial Intelligence, Natural Language Processing, Deep Learning courses? 
@@ -25,13 +25,13 @@ Please make sure your application follows the template.
 - What is your experience with Python and Javascript?
 
 # CloudCV Contributions
-If you have contributed to projects of CloudCV, please provide the link of the pull requests with one line description of the feature you added.  
+If you have contributed to projects of CloudCV, please provide the link of the pull requests with one-line description of the feature you added.  
 
 # Other open-source contributions
 Have you ever contributed to an open-source project, if so, to which project(s)? 
 
 # Project Details
-Very detailed description of the project idea. 
+A very detailed description of the project idea. 
 - Use flowcharts, diagrams and mocks as much as possible
 - Think about various tests that you will have to write
 - If your project involves writing APIs, what will those APIs look like
